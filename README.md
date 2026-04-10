@@ -1,3 +1,1 @@
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=doaso&theme=dark&show_icons=true&hide_border=true&count_private=true)
-![GitHub Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=doaso&theme=dark&show_icons=true&hide_border=true&layout=compact)
-![GitHub Stats](https://streak-stats.demolab.com?user=doaso&theme=dark&hide_border=true)
+[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/doaso?cardType=level-alternate&theme=github-dark&fontFamily=&showIcons=false&preferLogin=true)](https://git.io/awesome-stats-card)
